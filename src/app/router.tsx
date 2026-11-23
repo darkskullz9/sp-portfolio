@@ -6,6 +6,7 @@ import PagePlaceholder from "../components/common/PagePlaceholder";
 import Home from "../pages/Home/Home";
 import About from "../pages/About/About";
 import Skills from "../pages/Skills/Skills";
+import Projects from "../pages/Projects/Projects";
 import NotFound from "../pages/NotFound/NotFound";
 
 const router = createBrowserRouter([
@@ -29,12 +30,7 @@ const router = createBrowserRouter([
 
             {
                 path: "/projects",
-                element: (
-                    <PagePlaceholder
-                        title="Projets"
-                        description="Présentation de mes réalisations."
-                    />
-                ),
+                element: <Projects />,
             },
 
             {
