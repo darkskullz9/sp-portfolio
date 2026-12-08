@@ -8,6 +8,7 @@ const projects = [
             "Application de gestion des utilisateurs et des accès, avec authentification, gestion des rôles et administration des comptes.",
         technologies: ["PHP", "Symfony", "Twig", "Doctrine", "MySQL"],
     },
+
     {
         name: "8beat-studio",
         category: "Application audio",
@@ -15,6 +16,7 @@ const projects = [
             "Mini-station de travail audio numérique orientée production musicale, avec sampler, piano roll et mixer.",
         technologies: ["React", "TypeScript", "Vite", "Tone.js"],
     },
+
     {
         name: "Flutter POS",
         category: "Application de gestion",
@@ -22,6 +24,7 @@ const projects = [
             "Application de caisse et de gestion commerciale développée pour explorer la conception d'un logiciel multiplateforme.",
         technologies: ["Flutter", "Dart"],
     },
+    
     {
         name: "SP Portfolio",
         category: "Application web",
