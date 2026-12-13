@@ -1,6 +1,16 @@
 .header {
+    position: relative;
+    z-index: 100;
     width: 100%;
     padding: 1.25rem 1.5rem;
+}
+
+.headerContent {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 .nav {
@@ -8,8 +18,6 @@
     flex-wrap: wrap;
     align-items: center;
     gap: 1rem 1.5rem;
-    max-width: 1200px;
-    margin: 0 auto;
 }
 
 .navLink {
@@ -22,12 +30,84 @@
     opacity: 0.65;
 }
 
-@media (max-width: 600px) {
+.menuButton {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid #e2e8f0;
+    background-color: #ffffff;
+    color: #0f172a;
+    cursor: pointer;
+}
+
+.menuButton:focus-visible,
+.navLink:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 4px;
+}
+
+@media (max-width: 800px) {
     .header {
-        padding: 1rem;
+        padding: 1rem 1.25rem;
+    }
+
+    .headerContent {
+        justify-content: flex-end;
+    }
+
+    .menuButton {
+        display: flex;
     }
 
     .nav {
-        gap: 0.875rem 1rem;
+        position: absolute;
+        top: calc(100% - 2px);
+        right: 1.25rem;
+        left: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 0 1rem;
+        border: 1px solid #e2e8f0;
+        background-color: #ffffff;
+        box-shadow: 0 12px 30px rgb(15 23 42 / 10%);
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-8px);
+        transition:
+            opacity 0.2s ease,
+            transform 0.2s ease,
+            visibility 0.2s ease;
+    }
+
+    .navOpen {
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+        visibility: visible;
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .navLink {
+        padding: 0.875rem 0.5rem;
+        border-bottom: 1px solid #f1f5f9;
+    }
+
+    .navLink:last-child {
+        border-bottom: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nav {
+        transition: none;
+    }
+
+    .navLink {
+        transition: none;
     }
 }
