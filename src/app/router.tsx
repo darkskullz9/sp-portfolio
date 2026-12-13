@@ -8,7 +8,6 @@ import About from "../pages/About/About";
 import Skills from "../pages/Skills/Skills";
 import Projects from "../pages/Projects/Projects";
 import NotFound from "../pages/NotFound/NotFound";
-import Projects from "../pages/Projects/Projects";
 
 const router = createBrowserRouter([
     {
