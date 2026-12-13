@@ -8,6 +8,9 @@ import About from "../pages/About/About";
 import Skills from "../pages/Skills/Skills";
 import Projects from "../pages/Projects/Projects";
 import NotFound from "../pages/NotFound/NotFound";
+import Experiences from "../pages/Experiences/Experiences";
+import Watch from "../pages/Watch/Watch";
+import Contact from "../pages/Contact/Contact";
 
 const router = createBrowserRouter([
     {
@@ -35,42 +38,17 @@ const router = createBrowserRouter([
 
             {
                 path: "/experiences",
-                element: (
-                    <PagePlaceholder
-                        title="Expériences"
-                        description="Présentation de mes expériences professionnelles."
-                    />
-                ),
-            },
-
-            {
-                path: "/e5",
-                element: (
-                    <PagePlaceholder
-                        title="Épreuve E5"
-                        description="Présentation de mes réalisations professionnelles."
-                    />
-                ),
+                element: <Experiences />
             },
 
             {
                 path: "/watch",
-                element: (
-                    <PagePlaceholder
-                        title="Veille technologique"
-                        description="Présentation de ma veille technologique."
-                    />
-                ),
+                element: <Watch />
             },
 
             {
                 path: "/contact",
-                element: (
-                    <PagePlaceholder
-                        title="Contact"
-                        description="Retrouve ici mes informations de contact."
-                    />
-                ),
+                element: <Contact />
             },
         ],
     },

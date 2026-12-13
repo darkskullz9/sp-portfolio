@@ -26,10 +26,6 @@ function PublicLayout() {
                         Expériences
                     </Link>
 
-                    <Link className={styles.navLink} to="/e5">
-                        Épreuves E5
-                    </Link>
-
                     <Link className={styles.navLink} to="/watch">
                         Veille
                     </Link>
